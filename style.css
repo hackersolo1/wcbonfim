@@ -476,6 +476,7 @@ a {
 
 .service-card--highlight {
     background-color: var(--color-primary-container);
+    box-shadow: 0px 0px 24px rgba(0, 94, 178, 0.35);
 }
 
 
@@ -509,6 +510,12 @@ a {
     border-radius: var(--radius-md);
     margin-bottom: var(--space-3);
     transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .service-card__image--small {
+        height: auto;
+    }
 }
 
 .service-card__title {
